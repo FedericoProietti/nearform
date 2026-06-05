@@ -1,0 +1,6 @@
+fastapi[standard]==0.136.0
+SQLAlchemy==2.0.44
+PyMySQL==1.1.2
+cryptography==46.0.3
+redis==7.1.0
+kafka-python==2.3.0
